@@ -600,3 +600,7 @@ tr:hover td { background: var(--soft); }
 .chk { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; margin-top: 6px; }
 .chk label { display: flex; gap: 8px; align-items: center; margin: 0; font-weight: 400; }
 @media (max-width: 520px) { .chk { grid-template-columns: 1fr; } }
+
+/* Termos da reserva no popup */
+.termos { margin: 16px 0 8px; padding-left: 20px; display: grid; gap: 8px; line-height: 1.45; }
+.termos li::marker { color: var(--pr); font-weight: 700; }
