@@ -587,3 +587,11 @@ tr:hover td { background: var(--soft); }
   .out main { place-items: start center; padding-top: 8px; }
   .out .out-logo { display: none; }
 }
+
+/* Impressão do comprovante de reserva: só o conteúdo do modal */
+@media print {
+  body * { visibility: hidden; }
+  #m .mb, #m .mb * { visibility: visible; }
+  #m .mb { position: absolute; inset: 0 auto auto 0; width: 100%; box-shadow: none; }
+  #m .mb .row { display: none; }
+}
