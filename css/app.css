@@ -595,3 +595,8 @@ tr:hover td { background: var(--soft); }
   #m .mb { position: absolute; inset: 0 auto auto 0; width: 100%; box-shadow: none; }
   #m .mb .row { display: none; }
 }
+
+/* Preferências da reserva (caixas de seleção em duas colunas) */
+.chk { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; margin-top: 6px; }
+.chk label { display: flex; gap: 8px; align-items: center; margin: 0; font-weight: 400; }
+@media (max-width: 520px) { .chk { grid-template-columns: 1fr; } }
